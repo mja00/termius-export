@@ -1,0 +1,7 @@
+node_modules/
+# Exported data may contain private keys / passwords — never commit it.
+termius-export/
+*.key
+hosts.json
+ssh_config
+.DS_Store

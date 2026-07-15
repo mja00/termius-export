@@ -1,0 +1,38 @@
+{
+  "name": "termius-export",
+  "version": "0.1.0",
+  "description": "Read-only exporter for the modern Termius desktop app: decrypt your own saved hosts to an OpenSSH config or JSON.",
+  "type": "module",
+  "bin": {
+    "termius-export": "./bin/termius-export.js"
+  },
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "termius",
+    "ssh",
+    "export",
+    "ssh-config",
+    "decrypt"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "eslint": "^9.39.4"
+  }
+}
